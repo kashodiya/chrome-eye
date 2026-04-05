@@ -1,4 +1,4 @@
-# chrome-screenshot
+# chrome-eye
 
 Enables Claude Code to visually inspect what is currently open in Chrome by taking a screenshot of the active Chrome window.
 
